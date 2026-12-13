@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talks & Service — Liqiang Jing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #f4f4f3; --ink: #000; --inlink: #3f3f6d; --title: #191970; --extra: #3498db; --soft: #5a5a5a; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "EB Garamond", "Adobe Garamond Pro", Garamond, "Hoefler Text", Georgia, "Songti SC", "Noto Serif CJK SC", SimSun, serif;
+    font-size: 18.6px; line-height: 1.2;
+  }
+  a { color: var(--inlink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+  header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; padding: 34px 52px 30px; }
+  .site-title { font-family: "Cormorant Garamond", "EB Garamond", Garamond, Georgia, serif; font-weight: 500; font-size: 32px; letter-spacing: .01em; color: var(--ink); text-decoration: none; }
+  nav a { color: var(--ink); text-decoration: none; margin-left: 15px; padding-bottom: 1px; }
+  nav a.on, nav a:hover { border-bottom: 1px solid var(--ink); }
+
+  .page { max-width: 1190px; margin: 28px auto 0; padding: 0 48px 70px; display: grid; grid-template-columns: 228px minmax(0, 1fr); column-gap: 58px; }
+  .photo img { width: 228px; height: 228px; object-fit: cover; display: block; mix-blend-mode: multiply; }
+  p { margin: 0 0 .78em; }
+  .bio { max-width: 560px; }
+  .bio .links { margin-top: 1.2em; }
+
+  h2 { font-family: "Cormorant Garamond", "EB Garamond", Garamond, Georgia, serif; font-weight: 500; font-size: 29px; letter-spacing: .01em; line-height: 1.25; margin: 46px 0 6px; scroll-margin-top: 14px; }
+  .prose { max-width: 640px; }
+  .legend { font-size: .8em; color: var(--soft); margin: 0 0 6px; }
+
+  ul.rows { list-style: none; margin: 0; padding: 0; max-width: 830px; }
+  ul.rows li { display: flex; padding: 2px 0; }
+  .when { flex: none; width: 96px; font-size: .72em; padding-top: .34em; }
+  ul.rows.narrow .when { width: 66px; }
+  ul.rows li > div { flex: 1; min-width: 0; }
+  a.t { color: var(--title); text-decoration: none; }
+  span.t { color: var(--title); }
+  a.x, .award, a.award { color: var(--extra); text-decoration: none; }
+  a.t:hover, a.x:hover, a.award:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .au { font-size: .8em; color: var(--soft); padding: 1px 0 3px; }
+  .au a { color: inherit; text-decoration-color: #b9b9b9; }
+  .me { color: var(--ink); }
+
+  details { max-width: 830px; }
+  summary { cursor: pointer; color: var(--extra); padding: 5px 0 3px; width: fit-content; }
+  .badge { vertical-align: -3px; }
+  footer { margin-top: 54px; font-size: .8em; color: var(--soft); }
+  footer img { width: 140px; height: auto; display: block; margin-top: 10px; opacity: .8; }
+
+  @media (max-width: 800px) {
+    header { padding: 22px 22px 18px; }
+    .site-title { font-size: 28px; }
+    nav a { margin-left: 0; margin-right: 15px; }
+    .page { display: block; padding: 0 22px 50px; margin-top: 10px; }
+    .photo img { width: 170px; height: 170px; margin-bottom: 22px; }
+    ul.rows li { flex-direction: column; padding: 5px 0; }
+    .when, ul.rows.narrow .when { width: auto; padding-top: 0; color: var(--soft); }
+  }
+
+  .page { display: block; max-width: 860px; }
+  ul.rows { max-width: none; }
+</style>
+</head>
+<body>
+<header>
+  <a class="site-title" href="index.html">Liqiang Jing</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="papers.html">Papers</a>
+    <a href="honors.html">Honors</a>
+    <a class="on" href="service.html">Talks &amp; Service</a>
+  </nav>
+</header>
+<div class="page">
+<h2 style="margin-top:0">Talks</h2>
+<ul class="rows narrow">
+<li><span class="when">2026 Apr</span><div>Hallucination in Large Vision-Language Models. Guest lecture, UT Dallas.</div></li>
+<li><span class="when">2025 Jun</span><div>FIHA: Autonomous Hallucination Evaluation in Vision-Language Models with Davidson Scene Graphs. NICE学术 62期, virtual. <a class="x" href="https://docs.google.com/presentation/d/1weMMqJdhSa97vO8Kc2YOgQ9cjwYispRSLrtVnxCcCsY/edit?usp=sharing" target="_blank" rel="noopener">(slides)</a></div></li>
+<li><span class="when">2025 Mar</span><div>Factuality Evaluation for Multimodal Summarization. <a href="https://sites.google.com/view/docui-aaai25/" target="_blank" rel="noopener">The AAAI-25 Workshop on Document Understanding and Intelligence</a>, Philadelphia, Pennsylvania, USA.</div></li>
+<li><span class="when">2024 Feb</span><div>Evaluating Hallucination in LVLMs. <a href="https://superagi.com/agi-leap-summit/" target="_blank" rel="noopener">AGI Super Summit</a> hosted by SuperAGI.</div></li>
+<li><span class="when">2022 Oct</span><div>Counterfactual Reasoning for Out-of-distribution Multimodal Sentiment Analysis. ACM MM 2022 oral.</div></li>
+<li><span class="when">2022 Oct</span><div>CI-OCM: Counterfactual Inference towards Unbiased Outfit Compatibility Modeling. ACM MCFR 2022.</div></li>
+<li><span class="when">2022 Jul</span><div>V2P: Vision-to-Prompt based Multi-Modal Product Summary Generation. ACM SIGIR 2022 oral.</div></li>
+</ul>
+
+<h2>Teaching Assistant</h2>
+<ul class="rows">
+<li><span class="when">2025 Fall</span><div>CS 6320 Natural Language Processing, University of Texas at Dallas.</div></li>
+<li><span class="when">2024 Spring</span><div>CS 4375 <a href="https://xinyadu.github.io/cs4375/index.html" target="_blank" rel="noopener">Introduction to Machine Learning</a>, University of Texas at Dallas.</div></li>
+<li><span class="when">2023 Fall</span><div>CS 6320 <a href="https://xinyadu.github.io/cs6320/index.html" target="_blank" rel="noopener">Natural Language Processing</a>, University of Texas at Dallas.</div></li>
+<li><span class="when">2021 Spring</span><div>Machine Learning, Shandong University.</div></li>
+</ul>
+
+<h2>Professional Services</h2>
+<ul class="rows">
+<li><span class="when">Area chair</span><div>BMVC 2025.</div></li>
+<li><span class="when">Organizer</span><div>The First Workshop on Multimodal Knowledge and Language Modeling at IJCAI 2025.<br>Tutorial on Hallucinations in Large Language Models and Large Vision-Language Models at ICMR 2025.</div></li>
+<li><span class="when">Conference reviewer</span><div>2022: ACM MM Workshop, NeurIPS.<br>2023: ICML, NeurIPS, EMNLP.<br>2024: ICLR, ICML, LREC, COLING, ACM MM.<br>2025: ACL ARR, NeurIPS, ICLR, ICML, CVPR, COLM.<br>2026: ACL ARR, NeurIPS, ICLR, ICML, AAAI, COLM.</div></li>
+<li><span class="when">Journal reviewer</span><div>Information Sciences, IEEE TMM, IEEE TCSVT, IEEE TASLP, Neurocomputing, ACM TOIS, IEEE TIP, IEEE TKDE.</div></li>
+</ul>
+
+</div>
+</body>
+</html>
