@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liqiang Jing</title>
+<meta name="description" content="Liqiang Jing — multimodal learning and natural language processing. Evaluation and alignment of large vision-language models, and LLM agents for real-world tasks.">
+<meta name="keywords" content="Liqiang Jing, HFUT, SDU, UT Dallas, homepage, Ph.D.">
+<meta name="google-site-verification" content="OU-xCmiAYHXy1Aj5mcXXaFv9VjXH0fn1X__CmSR6dUg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #f4f4f3; --ink: #000; --inlink: #3f3f6d; --title: #191970; --extra: #3498db; --soft: #5a5a5a; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "EB Garamond", "Adobe Garamond Pro", Garamond, "Hoefler Text", Georgia, "Songti SC", "Noto Serif CJK SC", SimSun, serif;
+    font-size: 18.6px; line-height: 1.2;
+  }
+  a { color: var(--inlink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+  header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; padding: 34px 52px 30px; }
+  .site-title { font-family: "Cormorant Garamond", "EB Garamond", Garamond, Georgia, serif; font-weight: 500; font-size: 32px; letter-spacing: .01em; color: var(--ink); text-decoration: none; }
+  .site-title small { font-family: "Songti SC", "Noto Serif CJK SC", SimSun, serif; font-size: .58em; font-weight: 400; margin-left: .55em; letter-spacing: .08em; }
+  nav a { color: var(--ink); text-decoration: none; margin-left: 15px; padding-bottom: 1px; }
+  nav a.on, nav a:hover { border-bottom: 1px solid var(--ink); }
+
+  .page { max-width: 1190px; margin: 28px auto 0; padding: 0 48px 70px; display: grid; grid-template-columns: 228px minmax(0, 1fr); column-gap: 58px; }
+  .photo img { width: 228px; height: 228px; object-fit: cover; display: block; mix-blend-mode: multiply; }
+  p { margin: 0 0 .78em; }
+  .bio { max-width: 560px; }
+  .bio .links { margin-top: 1.2em; }
+
+  h2 { font-family: "Cormorant Garamond", "EB Garamond", Garamond, Georgia, serif; font-weight: 500; font-size: 29px; letter-spacing: .01em; line-height: 1.25; margin: 46px 0 6px; scroll-margin-top: 14px; }
+  .prose { max-width: 640px; }
+  .legend { font-size: .8em; color: var(--soft); margin: 0 0 6px; }
+
+  ul.rows { list-style: none; margin: 0; padding: 0; max-width: 830px; }
+  ul.rows li { display: flex; padding: 2px 0; }
+  .when { flex: none; width: 96px; font-size: .72em; padding-top: .34em; }
+  ul.rows.narrow .when { width: 66px; }
+  ul.rows li > div { flex: 1; min-width: 0; }
+  a.t { color: var(--title); text-decoration: none; }
+  span.t { color: var(--title); }
+  a.x, .award, a.award { color: var(--extra); text-decoration: none; }
+  a.t:hover, a.x:hover, a.award:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .au { font-size: .8em; color: var(--soft); padding: 1px 0 3px; }
+  .au a { color: inherit; text-decoration-color: #b9b9b9; }
+  .me { color: var(--ink); }
+
+  details { max-width: 830px; }
+  summary { cursor: pointer; color: var(--extra); padding: 5px 0 3px; width: fit-content; }
+  .badge { vertical-align: -3px; }
+  footer { margin-top: 54px; font-size: .8em; color: var(--soft); }
+  footer img { width: 140px; height: auto; display: block; margin-top: 10px; opacity: .8; }
+
+  @media (max-width: 800px) {
+    header { padding: 22px 22px 18px; }
+    .site-title { font-size: 28px; }
+    nav a { margin-left: 0; margin-right: 15px; }
+    .page { display: block; padding: 0 22px 50px; margin-top: 10px; }
+    .photo img { width: 170px; height: 170px; margin-bottom: 22px; }
+    ul.rows li { flex-direction: column; padding: 5px 0; }
+    .when, ul.rows.narrow .when { width: auto; padding-top: 0; color: var(--soft); }
+  }
+</style>
+</head>
+<body>
+<header>
+  <a class="site-title" href="index.html">Liqiang Jing<small>井立强</small></a>
+  <nav>
+    <a class="on" href="index.html">Home</a>
+    <a href="papers.html">Papers</a>
+    <a href="honors.html">Honors</a>
+    <a href="service.html">Talks &amp; Service</a>
+    <a href="patents.html">Patents</a>
+  </nav>
+</header>
+
+<div class="page">
+<div class="photo"><img src="../images/jingliqiang.jpg" alt="Liqiang Jing" width="228" height="228"></div>
+<div class="content">
+
+<section class="bio">
+    <p>Liqiang Jing received the Ph.D. degree at the University of Texas at Dallas supervised by <a href="https://xinyadu.github.io/" target="_blank" rel="noopener">Prof. Xinya Du</a>. He received the Master degree in the School of Computer Science and Technology from Shandong University in 2023 (advised by <a href="https://xuemengsong.github.io/" target="_blank" rel="noopener">Prof. Xuemeng Song</a> and <a href="https://liqiangnie.github.io/" target="_blank" rel="noopener">Prof. Liqiang Nie</a>). His research interests include multimodal learning and natural language processing. Now, he is very interested in <strong>Evaluation and Alignment for Large Vision-Language Models (LVLMs)/Large Language Models (LLMs), and LLMs/LVLMs as Agents for Real-world Tasks</strong>.</p>
+    <p>Email: jingliqiang6 AT gmail.com</p>
+    <p class="links"><a href="https://x.com/jingliqiang6" target="_blank" rel="noopener">Twitter</a> / <a href="https://www.linkedin.com/in/liqiang-jing-a0547523b/" target="_blank" rel="noopener">LinkedIn</a> / <a href="https://scholar.google.com/citations?hl=en&amp;user=aNXRSOsAAAAJ" target="_blank" rel="noopener">Google Scholar</a> / <a href="https://github.com/LiqiangJing" target="_blank" rel="noopener">GitHub</a> / <a href="../files/CV.pdf" target="_blank" rel="noopener">CV</a></p>
+</section>
+
+<h2 id="experience">Experience</h2>
+<ul class="rows narrow">
+<li><span class="when">2026</span><div>Applied Scientist Intern, Amazon Web Services (AWS), Bedrock, Seattle, USA. May 2026 – Aug 2026.<div class="au">Advisors: Eti Rastogi, <a href="https://jianfenghe-vt.netlify.app/" target="_blank" rel="noopener">Jianfeng He</a>, <a href="https://ericolony.github.io/Publications/" target="_blank" rel="noopener">Tianchen Zhao</a>, <a href="https://soumyasanyal.github.io/" target="_blank" rel="noopener">Soumya Sanyal</a>, Xiong Zhou, Jonathan Wu</div></div></li>
+<li><span class="when">2025</span><div>Applied Scientist Intern, Amazon Web Services (AWS), Bedrock, Seattle, USA. May 2025 – Aug 2025.<div class="au">Advisors: Xiong Zhou, Evangelia Spiliopoulou, Siddharth Varia, Neha Anna John, Ioannidis Vassilis</div></div></li>
+<li><span class="when">2024</span><div>Research Intern, Tencent America AI Lab, Bellevue, USA. May 2024 – Aug 2024.<div class="au">Advisors: <a href="https://scholar.google.com/citations?hl=en&amp;user=EeppWmkAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Xiaoyang Wang</a>, <a href="https://wenlinyao.github.io/" target="_blank" rel="noopener">Wenlin Yao</a>, <a href="https://wyu97.github.io/" target="_blank" rel="noopener">Wenhao Yu</a>, <a href="https://mayer123.github.io/" target="_blank" rel="noopener">Kaixin Ma</a>, <a href="https://panda0881.github.io/Hongming_Homepage/" target="_blank" rel="noopener">Hongming Zhang</a>, <a href="https://dongyu888.github.io/" target="_blank" rel="noopener">Dong Yu</a></div></div></li>
+<li><span class="when">2022</span><div>Research Intern, Alibaba DAMO Academy, Hangzhou, China. May 2022 – Jan 2023.<div class="au">Advisor: <a href="https://dblp.uni-trier.de/pid/207/9948.html" target="_blank" rel="noopener">Zhongzhou Zhao</a></div></div></li>
+<li><span class="when">2021</span><div>AIR <a href="https://damo.alibaba.com/collaborations/?lang=en" target="_blank" rel="noopener">(Alibaba Innovative Research)</a> Project Intern, Alibaba DAMO Academy, Hangzhou, China. Aug 2021 – Jan 2022.<div class="au">Advisor: <a href="https://dblp.uni-trier.de/pid/207/9948.html" target="_blank" rel="noopener">Zhongzhou Zhao</a></div></div></li>
+</ul>
+
+<h2 id="education">Education</h2>
+<ul class="rows">
+<li><span class="when">2023 – 2026</span><div>The University of Texas at Dallas. Ph.D. in Computer Science, Aug 2023 – Dec 2026.<div class="au">Advisor: <a href="https://xinyadu.github.io/" target="_blank" rel="noopener">Xinya Du</a></div></div></li>
+<li><span class="when">2020 – 2023</span><div>Shandong University. Master in Computer Technology, Sep 2020 – Jun 2023.<div class="au">Advisor: <a href="https://xuemengsong.github.io/" target="_blank" rel="noopener">Xuemeng Song</a> · Co-Advisor: <a href="https://liqiangnie.github.io/index.html" target="_blank" rel="noopener">Liqiang Nie</a></div></div></li>
+<li><span class="when">2016 – 2020</span><div>Hefei University of Technology. Bachelor in Computer Science and Technology, Sep 2016 – Jul 2020.</div></li>
+</ul>
+
+<h2 id="research">Research Summary</h2>
+<div class="prose">
+<p>In the early stages of my research, I focused on developing deep learning models—including BERT, Graph Neural Networks, and Convolutional Neural Networks—to solve specific NLP and multimodal tasks such as text sentiment analysis, controllable and stylized text generation, multimodal sentiment analysis, summarization, sarcasm detection, and sarcasm rationale generation. I also explored semi-supervised learning approaches to address low-resource challenges in NLP.</p>
+<p>More recently, I have shifted my focus to the evaluation, analysis, and optimization of Large Vision-Language Models (LVLMs). This includes designing new benchmarks and evaluation metrics to assess their capabilities, and employing post-training techniques (e.g., supervised fine-tuning and reinforcement learning) and synthetic data generation to enhance their ability to perform complex and reliable reasoning. In parallel, I am investigating ways to evaluate and improve agent systems, particularly in tasks such as code generation, data science workflows, and automated scientific discovery.</p>
+<p>Some of my research outputs have been integrated into the products of Alibaba, serving more than 200 companies (e.g., Givenchy, L’Oreal and Nestle). My <a href="https://github.com/bcdnlp/FAITHSCORE" target="_blank" rel="noopener">multimodal hallucination evaluation tool</a> has been downloaded more than <a href="https://pepy.tech/projects/faithscore" target="_blank" rel="noopener"><img class="badge" src="https://static.pepy.tech/badge/faithscore" alt="PyPI downloads of faithscore"></a> times and is widely used by academic institutions (e.g., UC Berkeley and UW) and industry (e.g., Intel Labs and Huggingface). My work DSBench was <a href="https://openai.com/index/introducing-chatgpt-agent/" target="_blank" rel="noopener">used by OpenAI for their new ChatGPT agent</a>. I received numerous honors and grants, including selection as a Best Short Paper Candidate at ACM CIKM 2025, the AAAI AI4Research Best Paper Award (2025), OpenAI Researcher Access Program awards (2024, 2025), Amazon Trusted AI Challenge – Global Top 10 Selection (Team Leader), and the Lambda Research Grant Program (2025).</p>
+</div>
+
+<footer>
+  Last update: Dec 2026.
+  <a href="https://mapmyvisitors.com/web/1c813" title="Visit tracker"><img src="https://mapmyvisitors.com/map.png?d=nCtvNcYyUuvLuUQ-fzMNgrxb5bWWvxwVCTN_TDqdw38&cl=ffffff" alt="Visitor map" loading="lazy"></a>
+</footer>
+
+</div>
+</div>
+</body>
+</html>
